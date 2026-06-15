@@ -1,0 +1,40 @@
+11/30/2018 11:15:43 AM $ [VerifySignature.VerifySignature.VerifyVCBR.VerifyPublicKeyXML.Verify_RSA_SHA1] System.ArgumentNullException: Value cannot be null.
+Parameter name: InString
+11/30/2018 11:16:31 AM $ [VerifySignature.VerifySignature.VerifyVCBR.VerifyPublicKeyXML.Verify_RSA_SHA1] System.ArgumentNullException: Value cannot be null.
+Parameter name: InString
+11/30/2018 11:16:58 AM $ [VerifySignature.VerifySignature.VerifyVCBR.VerifyPublicKeyXML.Verify_RSA_SHA1] System.ArgumentNullException: Value cannot be null.
+Parameter name: InString
+11/30/2018 11:17:44 AM $ [VerifySignature.VerifySignature.VerifyVCBR.VerifyPublicKeyXML.Verify_RSA_SHA1] System.ArgumentNullException: Value cannot be null.
+Parameter name: InString
+11/30/2018 11:18:15 AM $ [CheckSignature] Validation.SignatureException: Invalid signature for tx data: VCBR588742|VCBR588742|100.00|USD|100.00|USD|VN|001|Vietnam|||||ANH||ANH LE||256 NGUYEN VAN LUONGQUART 11 DISTRICT 6||HO CHI MINH||VN|000000|0000000000|||||||||AMADOU||SY|||||
+11/30/2018 11:24:16 AM $ [InsertCreateTxRequest] System.Data.SqlClient.SqlException: Violation of UNIQUE KEY constraint 'IX_CreateTxRequest_TxIdentifier'. Cannot insert duplicate key in object 'dbo.CreateTxRequest'.
+The statement has been terminated.
+11/30/2018 11:24:30 AM $ [VerifySignature.VerifySignature.VerifyVCBR.VerifyPublicKeyXML.Verify_RSA_SHA1] System.ArgumentNullException: Value cannot be null.
+Parameter name: InString
+11/30/2018 11:24:30 AM $ [VerifySignature.VerifySignature.VerifyVCBR.VerifyPublicKeyXML.Verify_RSA_SHA1] System.ArgumentNullException: Value cannot be null.
+Parameter name: InString
+11/30/2018 11:24:30 AM $ [VerifySignature.VerifySignature.VerifyVCBR.VerifyPublicKeyXML.Verify_RSA_SHA1] System.ArgumentNullException: Value cannot be null.
+Parameter name: InString
+11/30/2018 11:24:30 AM $ [VerifySignature.VerifySignature.VerifyVCBR.VerifyPublicKeyXML.Verify_RSA_SHA1] System.ArgumentNullException: Value cannot be null.
+Parameter name: InString
+11/30/2018 11:24:30 AM $ [CheckSignature] Validation.SignatureException: Invalid signature for tx data: VCBR588742|VCBR588742|100.00|USD|100.00|USD|VN|001|Vietnam|||||ANH||ANH LE||256 NGUYEN VAN LUONGQUART 11 DISTRICT 6||HO CHI MINH||VN|000000|0000000000|||||||||AMADOU||SY|||||
+11/30/2018 11:24:47 AM $ [VerifySignature.VerifySignature.VerifyVCBR.VerifyPublicKeyXML.Verify_RSA_SHA1] System.ArgumentNullException: Value cannot be null.
+Parameter name: InString
+11/30/2018 11:25:45 AM $ [VerifySignature.VerifySignature.VerifyVCBR.VerifyPublicKeyXML.Verify_RSA_SHA1] System.ArgumentNullException: Value cannot be null.
+Parameter name: InString
+11/30/2018 11:25:48 AM $ [VerifySignature.VerifySignature.VerifyVCBR.VerifyPublicKeyXML.Verify_RSA_SHA1] System.ArgumentNullException: Value cannot be null.
+Parameter name: InString
+11/30/2018 11:25:50 AM $ [VerifySignature.VerifySignature.VerifyVCBR.VerifyPublicKeyXML.Verify_RSA_SHA1] System.ArgumentNullException: Value cannot be null.
+Parameter name: InString
+11/30/2018 11:25:52 AM $ [VerifySignature.VerifySignature.VerifyVCBR.VerifyPublicKeyXML.Verify_RSA_SHA1] System.ArgumentNullException: Value cannot be null.
+Parameter name: InString
+11/30/2018 11:25:52 AM $ [CheckSignature] Validation.SignatureException: Invalid signature for tx data: VCBR588742|VCBR588742|100.00|USD|100.00|USD|VN|001|Vietnam|||||ANH||ANH LE||256 NGUYEN VAN LUONGQUART 11 DISTRICT 6||HO CHI MINH||VN|000000|0000000000|||||||||AMADOU||SY|||||
+11/30/2018 11:39:40 AM $ [VerifySignature.VerifySignature.VerifyVCBR.VerifyPublicKeyXML.Verify_RSA_SHA1] System.ArgumentNullException: Value cannot be null.
+Parameter name: InString
+11/30/2018 11:39:40 AM $ [VerifySignature.VerifySignature.VerifyVCBR.VerifyPublicKeyXML.Verify_RSA_SHA1] System.ArgumentNullException: Value cannot be null.
+Parameter name: InString
+11/30/2018 11:39:40 AM $ [VerifySignature.VerifySignature.VerifyVCBR.VerifyPublicKeyXML.Verify_RSA_SHA1] System.ArgumentNullException: Value cannot be null.
+Parameter name: InString
+11/30/2018 11:39:40 AM $ [VerifySignature.VerifySignature.VerifyVCBR.VerifyPublicKeyXML.Verify_RSA_SHA1] System.ArgumentNullException: Value cannot be null.
+Parameter name: InString
+11/30/2018 11:39:40 AM $ [CheckSignature] Validation.SignatureException: Invalid signature for tx data: VCBR588742|VCBR588742|100.00|USD|100.00|USD|VN|001|Vietnam|||||ANH||ANH LE||256 NGUYEN VAN LUONGQUART 11 DISTRICT 6||HO CHI MINH||VN|000000|0000000000|||||||||AMADOU||SY|||||

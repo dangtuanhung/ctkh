@@ -1,0 +1,103 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="CancelTxRequest" Collapsed="true">
+    <Position X="3.75" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ABAAAAAQBAkAAAAJAAAAAAAAAAAAQBAAAAAQAAAAAAA=</HashCode>
+      <FileName>App_Code\CancelTxRequest.cs</FileName>
+      <NewMemberFileName>App_Code\CreateTxRequest.cs</NewMemberFileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CreateTxResponse" Collapsed="true">
+    <Position X="0.5" Y="5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ABgAAAAQAAgAAAAIAAAAAAAAAAAAABAAAAAwAAAAAAA=</HashCode>
+      <FileName>App_Code\CreateTxResponse.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="UTRequest" Collapsed="true">
+    <Position X="4.75" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>gAAAAIAAAAgEAAAIAAAAAAIAAICAAAAAAAAAQAAAAAA=</HashCode>
+      <FileName>App_Code\UTRequest.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="UTResponse" Collapsed="true">
+    <Position X="4.75" Y="3.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAgAAAAAAAAAAAAAAAAAAAAAAAAIAAAACAAAAAAIA=</HashCode>
+      <FileName>App_Code\UTResponse.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CreateTxRequest" Collapsed="true">
+    <Position X="0.5" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>gFACA4AaAg8AihINCIAwDAAAIIwIAhAECQowEAFAIrE=</HashCode>
+      <FileName>App_Code\CreateTxRequest.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="CancelTxResponse" Collapsed="true">
+    <Position X="3.75" Y="5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ABgAAAAQAAgAAAAIAAAAAAAAAAAAABAAAAAwAAAAAAA=</HashCode>
+      <FileName>App_Code\CancelTxResponse.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="InfoModifyRequest" Collapsed="true">
+    <Position X="2" Y="1.75" Width="1.75" />
+    <TypeIdentifier>
+      <HashCode>gBAAAoAQAA8AgAINCAAgCAAAIIgIAhAACAIQEAAAALA=</HashCode>
+      <FileName>App_Code\InfoModifyRequest.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="NotificationRequest" Collapsed="true">
+    <Position X="5.25" Y="1.75" Width="1.75" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAgAAAAIAAAAAAAAAAAAAABAAAAAQAAAAAA=</HashCode>
+      <FileName>App_Code\NotificationRequest.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="NotificationConfirmRequest" Collapsed="true">
+    <Position X="7" Y="1.75" Width="2.25" />
+    <TypeIdentifier>
+      <HashCode>ABAAAAAQAAgAAAAIAACAAAAAgAAAABAAAAAQAAAAAAA=</HashCode>
+      <FileName>App_Code\NotificationConfirmRequest.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ValidateAccountRequest" Collapsed="true">
+    <Position X="9.25" Y="1.75" Width="2" />
+    <TypeIdentifier>
+      <HashCode>gBACAoAQAAoAAAAIAAAACAAAAIgAAgAAAAIAEAAAApA=</HashCode>
+      <FileName>App_Code\ValidateAccountRequest.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="InfoModifyResponse" Collapsed="true">
+    <Position X="2" Y="5" Width="1.75" />
+    <TypeIdentifier>
+      <HashCode>ABgAAAAQAAgAAAAIAAAAAAAAAAAAABAAAAAwAAAAAAA=</HashCode>
+      <FileName>App_Code\InfoModifyResponse.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="NotificationResponse" Collapsed="true">
+    <Position X="5.25" Y="5" Width="1.75" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAgAAAAYAAAAABAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>App_Code\NotificationResponse.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="NotificationConfirmResponse" Collapsed="true">
+    <Position X="7" Y="5" Width="2.25" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAgAAAAIAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>App_Code\NotificationConfirmResponse.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="ValidateAccountResponse" Collapsed="true">
+    <Position X="9.25" Y="5" Width="2" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAgAAAAIAAAAAAAAAAAAAAgAAAAIAAAAAAA=</HashCode>
+      <FileName>App_Code\ValidateAccountResponse.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Font Name="Tahoma" Size="8.25" />
+</ClassDiagram>
